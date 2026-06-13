@@ -1,0 +1,76 @@
+# Wbudowane i tymczasowe foldery Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Aa]ssets/AssetStoreTools*
+
+# Pliki projektów i IDE (Visual Studio)
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+
+# Metadane tworzone przez Unity
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Raporty o błędach Unity
+sysinfo.txt
+crashlytics-build.properties
+
+# Zbudowane aplikacje i paczki
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ==========================================
+# POMINĘCIE ZASOBÓW Z ASSET STORE
+# (folder + plik .meta)
+# ==========================================
+/Assets/3Dfrk/
+/Assets/3Dfrk.meta
+/Assets/Blood decal pack/
+/Assets/Blood decal pack.meta
+/Assets/Brick Project Studio/
+/Assets/Brick Project Studio.meta
+/Assets/danthaigames/
+/Assets/danthaigames.meta
+/Assets/DesksCollection-Mavi3D/
+/Assets/DesksCollection-Mavi3D.meta
+/Assets/LeartesStudios/
+/Assets/LeartesStudios.meta
+/Assets/Low Poly Pistol Weapon Pack 1/
+/Assets/Low Poly Pistol Weapon Pack 1.meta
+/Assets/Office Room Furniture/
+/Assets/Office Room Furniture.meta
+/Assets/QA_Books/
+/Assets/QA_Books.meta
+/Assets/Sat Productions/
+/Assets/Sat Productions.meta
+/Assets/ZombieMale_AAB/
+/Assets/ZombieMale_AAB.meta
+/Assets/Zombie/
+/Assets/Zombie.meta
+/Assets/_Recovery/
+/Assets/_Recovery.meta

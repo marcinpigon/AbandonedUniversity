@@ -1,0 +1,119 @@
+# ===========================
+# UNITY GENERATED FILES
+# ===========================
+
+# Temp & cache folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Unity auto-generated meta files for ignored folders
+# (meta files for your own assets are still tracked)
+
+# VisualStudio / Rider cache
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files
+# Only ignored when they belong to ignored folders (see below)
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# ASSET STORE PACKAGES
+# (third-party, not yours)
+# ===========================
+
+Assets/3Dfrk/
+Assets/3Dfrk.meta
+
+Assets/Blood decal pack/
+Assets/Blood decal pack.meta
+
+Assets/Brick Project Studio/
+Assets/Brick Project Studio.meta
+
+Assets/danthaigames/
+Assets/danthaigames.meta
+
+Assets/DesksCollection-Mavi3D/
+Assets/DesksCollection-Mavi3D.meta
+
+Assets/LeartesStudios/
+Assets/LeartesStudios.meta
+
+Assets/Low Poly Pistol Weapon Pack 1/
+Assets/Low Poly Pistol Weapon Pack 1.meta
+
+Assets/Office Room Furniture/
+Assets/Office Room Furniture.meta
+
+Assets/QA_Books/
+Assets/QA_Books.meta
+
+Assets/Sat Productions/
+Assets/Sat Productions.meta
+
+Assets/ZombieMale_AAB/
+Assets/ZombieMale_AAB.meta
+
+Assets/Zombie/
+Assets/Zombie.meta
+
+Assets/_Recovery/
+Assets/_Recovery.meta
+
+# ===========================
+# UNITY PACKAGE CACHE
+# ===========================
+
+# Packages downloaded via Package Manager (not your code)
+Packages/
+
+# ===========================
+# CRASH REPORTS & LOGS
+# ===========================
+
+sysinfo.txt
+crashlytics-build.properties
+Assets/AssetStoreTools*
+
+# ===========================
+# WHAT IS TRACKED (your own assets)
+# ===========================
+# The following are NOT ignored and will be committed:
+#   Assets/**/*.cs          (your C# scripts)
+#   Assets/**/*.unity       (your scenes)
+#   Assets/**/*.prefab      (your prefabs)
+#   Assets/**/*.fbx         (your 3D models)
+#   Assets/**/*.png / .jpg  (your textures)
+#   Assets/**/*.wav / .mp3  (your audio)
+#   Assets/**/*.meta        (meta files for the above)
+#   ProjectSettings/        (project configuration)
+
+# ProjectSettings should always be tracked
+!ProjectSettings/
